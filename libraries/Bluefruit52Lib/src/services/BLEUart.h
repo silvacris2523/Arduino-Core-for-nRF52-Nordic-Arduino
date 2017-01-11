@@ -36,7 +36,7 @@
 #ifndef BLEUART_H_
 #define BLEUART_H_
 
-#include "utility/common_inc.h"
+#include "bluefruit_common.h"
 #include "utility/adafruit_fifo.h"
 
 #include "BLECharacteristic.h"
