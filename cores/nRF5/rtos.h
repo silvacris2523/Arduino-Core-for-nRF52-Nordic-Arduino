@@ -48,4 +48,7 @@
 #include "queue.h"
 #include "semphr.h"
 
+#define rtos_malloc(x)  pvPortMalloc(x)
+#define rtos_free(x)    vPortFree(x)
+
 #endif /* RTOS_H_ */
