@@ -21,7 +21,7 @@ void setup()
   Serial.println("Bluefruit52 Central Scan Example");
 
   // up to 1 peripheral conn and 1 central conn
-  Bluefruit.begin(0, 1);
+  Bluefruit.begin(true, true);
   Bluefruit.setName("Bluefruit52");
 
   // Start Central Scan
