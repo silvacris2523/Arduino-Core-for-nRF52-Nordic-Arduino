@@ -39,6 +39,10 @@
 
 #include <Arduino.h>
 
+#if CFG_DEBUG
+const char* dbg_ble_event_str(uint16_t evt_id);
+#endif
+
 int dbgHeapTotal(void);
 int dbgHeapUsed(void);
 
