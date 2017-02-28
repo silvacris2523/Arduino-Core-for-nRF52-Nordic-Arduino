@@ -39,7 +39,9 @@
 #include "nffs/nffs.h"
 #include "fs/fsutil.h"
 
+#include "NffsDirEntry.h"
 #include "NffsFile.h"
+#include "NffsDir.h"
 
 class NewtNffs
 {
