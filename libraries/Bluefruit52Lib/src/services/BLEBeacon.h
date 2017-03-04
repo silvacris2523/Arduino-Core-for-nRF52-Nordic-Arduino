@@ -41,6 +41,8 @@
 #include "BLECharacteristic.h"
 #include "BLEService.h"
 
+class BLEAdvertising; // foward declare
+
 class BLEBeacon
 {
   private:
@@ -63,6 +65,7 @@ class BLEBeacon
     void setRssiAt1m(int8_t rssi);
 
     bool start(void);
+    bool start(BLEAdvertising& adv);
 };
 
 
