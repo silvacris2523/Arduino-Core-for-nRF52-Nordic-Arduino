@@ -60,14 +60,8 @@ void setup()
   blemidi.setWriteCallback(midi_write_callback);
   blemidi.start();
 
-  /* Set connection interval (min, max) to your perferred value.
-   * Note: It is already set by BLEMidi::start() to 11.25ms - 15ms
-   * min = 9*1.25=11.25 ms, max = 12*1.25= 15 ms 
-   */
-  /* Bluefruit.setConnInterval(9, 12); */  
-
-  // Initialize MIDI on channel 4
-  MIDI.begin(4);
+  // Initialize MIDI, listen to all channels
+  MIDI.begin(MIDI_CHANNEL_OMNI);
 
   // Set up Advertising Packet
   setupAdv();
