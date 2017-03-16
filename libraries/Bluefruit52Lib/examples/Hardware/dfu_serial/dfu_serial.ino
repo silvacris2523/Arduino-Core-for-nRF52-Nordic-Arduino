@@ -17,7 +17,7 @@
 
 void setup() 
 {
-  enterSerialDFU();
+  enterSerialDfu();
 }
 
 
