@@ -14,7 +14,6 @@
 #include <bluefruit.h>
 
 BLEDis bledis;
-BLEUart bleuart;
 BLEHidAdafruit blehid;
 
 bool hasKeyPressed = false;
@@ -24,17 +23,23 @@ void setup()
   Serial.begin(115200);
 
   Serial.println("Bluefruit52 HID Keyboard Example");
+  Serial.println("--------------------------------");
+
+  Serial.println();
+  Serial.println("Go to your phone's Bluetooth settings to pair your device");
+  Serial.println("then open an application that accepts keyboard input");
+
+  Serial.println();
+  Serial.println("Enter the character(s) to send:");
+  Serial.println();  
 
   Bluefruit.begin();
   Bluefruit.setName("Bluefruit52");
 
   // Configure and Start Device Information Service
   bledis.setManufacturer("Adafruit Industries");
-  bledis.setModel("Bluefruit Feather52");
+  bledis.setModel("Bluefruit Feather 52");
   bledis.begin();
-
-  // Configure and Start BLE Uart Service
-  bleuart.begin();
 
   /* Start BLE HID
    * Note: Apple requires BLE device must have min connection interval >= 20m
@@ -56,14 +61,6 @@ void setup()
 
   // Start Advertising
   Bluefruit.Advertising.start();
-
-  Serial.println();
-  Serial.println("Go to your phone's Bluetooth settings to pair your device");
-  Serial.println("then open an application that accepts keyboard input");
-
-  Serial.println();
-  Serial.println("Enter the character(s) to send:");
-  Serial.println();  
 }
 
 void setupAdv(void)
