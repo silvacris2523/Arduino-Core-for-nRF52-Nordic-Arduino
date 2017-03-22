@@ -33,20 +33,26 @@
     SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 */
 /**************************************************************************/
-#ifndef BLECHARACTERISTICCENTRAL_H_
-#define BLECHARACTERISTICCENTRAL_H_
+#ifndef BLECENTRALCHARACTERISTIC_H_
+#define BLECENTRALCHARACTERISTIC_H_
 
 #include "bluefruit_common.h"
 #include "BLEUuid.h"
 #include "BLECharacteristic.h"
 
-class BLECharacteristicCentral
+class BLECentralCharacteristic
 {
   public:
+    BLEUuid uuid;
+
+    BLECentralCharacteristic(void);
+    BLECentralCharacteristic(ble_gattc_char_t* gattc_char);
+
+
 
   private:
     ble_gattc_char_t _chr;
 
 };
 
-#endif /* BLECHARACTERISTICCENTRAL_H_ */
+#endif /* BLECENTRALCHARACTERISTIC_H_ */
