@@ -51,7 +51,7 @@ class BLECentralCharacteristic
     BLECentralCharacteristic(void);
     BLECentralCharacteristic(BLEUuid bleuuid);
 
-    bool discoverDescriptor(void);
+    bool discoverDescriptor(uint16_t conn_handle);
     void begin(void);
 
     uint16_t valueHandle();
@@ -73,6 +73,8 @@ class BLECentralCharacteristic
     typedef void (*indicate_cb_t) (BLECentralCharacteristic& chr, uint8_t* data, uint16_t len);
 
     void setNotifyCallback(notify_cb_t fp);
+
+    void assign(ble_gattc_char_t* gattc_chr);
 
   private:
     ble_gattc_char_t   _chr;
