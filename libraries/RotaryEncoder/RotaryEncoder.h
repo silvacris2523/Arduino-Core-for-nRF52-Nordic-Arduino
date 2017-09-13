@@ -41,7 +41,7 @@
 class HwRotaryEncoder
 {
   public:
-    typedef void (*callback_t) (int32_t step);
+    typedef void (*callback_t) (int step);
 
     HwRotaryEncoder(void)
     {
@@ -67,6 +67,9 @@ class HwRotaryEncoder
     void    clearAbs(void);
 
     void setCallback(callback_t fp);
+
+    // Internal API
+    void _irq_handler(void);
 
   private:
     int8_t _pina, _pinb;
