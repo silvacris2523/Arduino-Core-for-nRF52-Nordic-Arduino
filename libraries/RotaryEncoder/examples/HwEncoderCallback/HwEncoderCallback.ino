@@ -43,10 +43,10 @@ void encoder_callback(int step)
 {
   if ( step > 0 )
   {
-    Serial.println("Left");
+    Serial.println("Right");
   }else
   {
-    Serial.println("Right");
+    Serial.println("Left");
   }  
 }
 
