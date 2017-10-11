@@ -39,6 +39,37 @@
 #include "HapUuid.h"
 #include "HapAccessoryInfo.h"
 
+enum
+{
+  HAP_CAT_OTHER = 1           ,
+  HAP_CAT_BRIDGE              ,
+  HAP_CAT_FAN                 ,
+  HAP_CAT_GARAGE              ,
+  HAP_CAT_LIGHTBULB           ,
+  HAP_CAT_DOOR_LOCK           ,
+  HAP_CAT_OUTLET              ,
+  HAP_CAT_SWITCH              ,
+  HAP_CAT_THERMOSTAT          ,
+  HAP_CAT_SENSOR              ,
+  HAP_CAT_SECURITY_SYSTEM     ,
+  HAP_CAT_DOOR                ,
+  HAP_CAT_WINDOWS             ,
+  HAP_CAT_WINDOWS_COVERING    ,
+  HAP_CAT_PROGRAMMABLE_SWITCH ,
+  HAP_CAT_RANGE_EXTENDER      ,
+  HAP_CAT_IP_CAMERA           ,
+  HAP_CAT_VIDEO_DOOR_BELL     ,
+  HAP_CAT_AIR_PURFIER         ,
+};
 
+#define HOMEKIT_PROTOCOL_VERION   2
+
+class BLEHomekit : public Advertisable
+{
+  public:
+    virtual bool setAdv(BLEAdvertisingData& adv);
+
+  private:
+};
 
 #endif /* BLEHOMEKIT_H_ */
