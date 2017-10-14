@@ -36,7 +36,7 @@
 #ifndef BLEHOMEKIT_H_
 #define BLEHOMEKIT_H_
 
-#include "HapUuid.h"
+#include "HAPUuid.h"
 #include "HapAccessoryInfo.h"
 
 enum
