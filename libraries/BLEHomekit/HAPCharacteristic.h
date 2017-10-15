@@ -43,7 +43,7 @@ class HAPCharacteristic : public BLECharacteristic
   public:
     static BLEUuid _g_uuid_cid;
 
-    HAPCharacteristic(BLEUuid bleuuid, uint8_t format, uint16_t unit);
+    HAPCharacteristic(BLEUuid bleuuid, uint8_t format, uint16_t unit = UUID16_UNIT_UNITLESS);
     virtual err_t begin(void);
 
   private:
