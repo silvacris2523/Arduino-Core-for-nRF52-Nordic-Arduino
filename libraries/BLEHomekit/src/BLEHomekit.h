@@ -41,6 +41,7 @@
 #include "HAPService.h"
 
 #include "service/HAPAccessoryInfo.h"
+#include "service/HAPProtocol.h"
 #include "service/HAPPairing.h"
 #include "service/HAPLightBulb.h"
 
@@ -80,8 +81,8 @@ class BLEHomekit : public Advertisable
 
   private:
     // Mandatory services
-    HAPService _protocol_info;
-    HAPPairing _pairing;
+    HAPProtocol _protocol;
+    HAPPairing  _pairing;
 
     HAPLightBulb _lightbulb;
 };
