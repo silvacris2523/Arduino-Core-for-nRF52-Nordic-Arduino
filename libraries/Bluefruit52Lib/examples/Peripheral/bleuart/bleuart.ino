@@ -115,9 +115,6 @@ void loop()
     ch = (uint8_t) bleuart.read();
     Serial.write(ch);
   }
-
-  // Request CPU to enter low-power mode until an event/interrupt occurs
-  waitForEvent();
 }
 
 // callback invoked when central connects
