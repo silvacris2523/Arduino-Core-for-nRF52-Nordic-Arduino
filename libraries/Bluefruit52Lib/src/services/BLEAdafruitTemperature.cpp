@@ -67,7 +67,7 @@ err_t BLEAdafruitTemperature::begin (void)
   // Add Temperature Characteristic
   Temperature.setProperties(CHR_PROPS_READ | CHR_PROPS_NOTIFY);
   Temperature.setPermission(SECMODE_OPEN, SECMODE_NO_ACCESS);
-  Temperature.setFixedLen(2);
+  Temperature.setFixedLen(4);
   VERIFY_STATUS( Temperature.begin() );
 
   // Add Measurement Interval Characteristic
