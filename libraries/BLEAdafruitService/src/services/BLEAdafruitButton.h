@@ -25,12 +25,6 @@
 #ifndef BLE_ADAFRUIT_BUTTON_H_
 #define BLE_ADAFRUIT_BUTTON_H_
 
-#include "bluefruit_common.h"
-
-#include "BLECharacteristic.h"
-#include "BLEService.h"
-#include "BLEAdafruitSensor.h"
-
 class BLEAdafruitButton : public BLEAdafruitSensor
 {
   public:
