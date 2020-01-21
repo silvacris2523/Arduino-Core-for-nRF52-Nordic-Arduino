@@ -12,6 +12,10 @@
  any redistribution
 *********************************************************************/
 
+#include <bluefruit.h>
+#include <SPI.h>
+#include <Adafruit_GFX.h>
+
 /* This sketch demonstrates the "Image Upload" feature of Bluefruit Mobile App.
  * Following TFT Display are supported
  *  - https://www.adafruit.com/product/3315
@@ -26,9 +30,6 @@
 // [Configurable] Please select one of above supported Display to match your hardware setup
 #define TFT_IN_USE          TFT_35_FEATHERWING
 
-#include <bluefruit.h>
-#include <SPI.h>
-#include <Adafruit_GFX.h>
 
 #if defined(ARDUINO_NRF52832_FEATHER)
   // Feather nRF52832
@@ -245,7 +246,7 @@ void bleuart_rx_callback(uint16_t conn_hdl)
 
     totalPixel++;
 
-    // enough to draw an image line
+    // have enough to draw an image line
     if ( (totalPixel % imageWidth) == 0 )
     {
       tft.drawRGBBitmap(0, totalPixel/imageWidth, pixel_buf, imageWidth, 1);
