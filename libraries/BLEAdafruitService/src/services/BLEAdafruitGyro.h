@@ -22,7 +22,7 @@
  * THE SOFTWARE.
  */
 
-#ifndef BLEADAFRUITACCEL_H_
+#ifndef BLEADAFRUITGYRO_H_
 #define BLEADAFRUITGYRO_H_
 
 class BLEAdafruitGyro : public BLEAdafruitSensor
@@ -30,9 +30,10 @@ class BLEAdafruitGyro : public BLEAdafruitSensor
   public:
     static const uint8_t UUID128_SERVICE[16];
     static const uint8_t UUID128_CHR_DATA[16];
+    static const int32_t DEFAULT_PERIOD = 1000;
 
     BLEAdafruitGyro(void);
     virtual err_t begin(void);
 };
 
-#endif /* BLEADAFRUITACCEL_H_ */
+#endif /* BLEADAFRUITGYRO_H_ */
