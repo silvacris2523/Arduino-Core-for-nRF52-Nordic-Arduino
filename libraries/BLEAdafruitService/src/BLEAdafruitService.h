@@ -32,6 +32,7 @@
 
 #include "services/BLEAdafruitAccel.h"
 #include "services/BLEAdafruitAddressablePixel.h"
+#include "services/BLEAdafruitBaro.h"
 #include "services/BLEAdafruitButton.h"
 #include "services/BLEAdafruitGyro.h"
 #include "services/BLEAdafruitHumid.h"
