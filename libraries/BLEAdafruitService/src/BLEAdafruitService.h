@@ -39,6 +39,7 @@
 #include "services/BLEAdafruitLightSensor.h"
 #include "services/BLEAdafruitMagnetic.h"
 #include "services/BLEAdafruitQuaternion.h"
+#include "services/BLEAdafruitSound.h"
 #include "services/BLEAdafruitTemperature.h"
 #include "services/BLEAdafruitTone.h"
 
