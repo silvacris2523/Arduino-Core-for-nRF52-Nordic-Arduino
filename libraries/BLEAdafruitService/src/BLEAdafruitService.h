@@ -34,6 +34,7 @@
 #include "services/BLEAdafruitAddressablePixel.h"
 #include "services/BLEAdafruitBaro.h"
 #include "services/BLEAdafruitButton.h"
+#include "services/BLEAdafruitColor.h"
 #include "services/BLEAdafruitGyro.h"
 #include "services/BLEAdafruitHumid.h"
 #include "services/BLEAdafruitLightSensor.h"
